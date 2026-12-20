@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bmkg-disaster-intelligence": {
+      "command": "python",
+      "args": ["/ABSOLUTE/PATH/TO/server_mcp.py"]
+    }
+  }
+}
